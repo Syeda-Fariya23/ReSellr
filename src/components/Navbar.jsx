@@ -15,7 +15,7 @@ const Navbar = () => {
 
         if (!search) return;
 
-        navigate(`/products?search=${encodeURIComponent(search.toLocaleLowerCase())}`);
+       navigate(`/allproducts?search=${encodeURIComponent(search)}`);
     };
 
     return (
