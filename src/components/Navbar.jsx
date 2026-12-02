@@ -19,6 +19,7 @@ const Navbar = () => {
     };
 
     return (
+        
         <nav className="w-full bg-white shadow-sm px-4 sm:px-6 py-3 sm:py-4">
             <div className="max-w-7xl mx-auto flex flex-wrap md:flex-nowrap items-center gap-3 md:gap-5">
 

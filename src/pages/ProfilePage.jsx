@@ -8,9 +8,10 @@ const ProfilePage = () => {
     const { user, setUser } = useContext(AuthContext);
 
     const handleLogout = () => {
-        setUser(null);
-        navigate("/");
-    }
+    setUser(null);
+    localStorage.removeItem("user");
+    navigate("/");
+}
 
     return (
         <div className="min-h-screen bg-[#F5F6F2] px-6 py-12">
@@ -97,7 +98,8 @@ const ProfilePage = () => {
                             </p>
                         </div>
 
-                        <div className="border rounded-xl p-5">
+                        <div onClick={()=>navigate("/saved-products")}
+                            className="border rounded-xl p-5">
                             <Heart className="text-[#647A62] mb-3" />
                             <h4 className="font-semibold">Saved Products</h4>
                             <p className="text-sm text-gray-500 mt-1">

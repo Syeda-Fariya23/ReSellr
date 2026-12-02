@@ -15,12 +15,19 @@ const AuthPage = () => {
     const email = formData.get('email')
     const password = formData.get('password')
 
-    if (isLogin) {
-      // console.log("Login:", email, password)
-      setUser({
-        name:"fariya",
-        email:email,
-      })
+     if (isLogin) {
+      const loggedInUser = {
+        name: "fariya",
+        email: email,
+      };
+
+      setUser(loggedInUser);
+
+      localStorage.setItem(
+        "user",
+        JSON.stringify(loggedInUser)
+      );
+
       navigate("/")
     } else {
       const name = formData.get('name')

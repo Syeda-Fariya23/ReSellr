@@ -8,6 +8,7 @@ import { AuthProvider } from "./context/AuthContext";
 import ProfilePage from "./pages/ProfilePage";
 import ProtectedRoute from "./components/ProtectedRoute";
 import MyListingPage from './pages/MyListingPage';
+import SavedProducts from "./pages/SavedProducts";
 const App = () => {
   return (
     <BrowserRouter>
@@ -27,6 +28,11 @@ const App = () => {
             <Route path='/my-listings' element={<ProtectedRoute>
               <MyListingPage />
             </ProtectedRoute>} />
+            <Route path="/saved-products" element={
+              <ProtectedRoute>
+                <SavedProducts />
+              </ProtectedRoute>
+            } />
           </Routes>
         </div>
       </AuthProvider>
