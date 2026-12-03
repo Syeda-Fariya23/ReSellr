@@ -1,3 +1,4 @@
+// Context API as a common information center that multiple components can access.
 import { createContext, useState } from "react";
 const AuthContext = createContext();
 const AuthProvider = ({ children }) => {
@@ -13,6 +14,7 @@ const AuthProvider = ({ children }) => {
     });
 
     return (
+        
         <AuthContext.Provider value={{ user, setUser }}>
             {children}
         </AuthContext.Provider>

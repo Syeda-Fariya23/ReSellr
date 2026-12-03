@@ -10,7 +10,7 @@ const AuthPage = () => {
   const handleSubmit = (event) => {
     event.preventDefault()
 
-    const formData = new FormData(event.target)
+    const formData = new FormData(event.target)//This collects the values from your form.
 
     const email = formData.get('email')
     const password = formData.get('password')
@@ -23,10 +23,7 @@ const AuthPage = () => {
 
       setUser(loggedInUser);
 
-      localStorage.setItem(
-        "user",
-        JSON.stringify(loggedInUser)
-      );
+      localStorage.setItem( "user",JSON.stringify(loggedInUser));
 
       navigate("/")
     } else {
@@ -183,6 +180,7 @@ const AuthPage = () => {
               onClick={() => setIsLogin(!isLogin)}
               className="text-[#829B78] font-bold ml-1 hover:underline"
             >
+              {/* Conditional Rendering */}
               {isLogin ? "Sign Up" : "Login"}
             </button>
 

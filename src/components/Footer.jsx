@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 const Footer = () => {
   return (
@@ -28,10 +29,26 @@ const Footer = () => {
             </h3>
 
             <ul className="space-y-3 text-sm text-gray-300">
-              <li className="hover:text-[#829B78] transition cursor-pointer">Home</li>
-              <li className="hover:text-[#829B78] transition cursor-pointer">Products</li>
-              <li className="hover:text-[#829B78] transition cursor-pointer">Categories</li>
-              <li className="hover:text-[#829B78] transition cursor-pointer">Contact Us</li>
+              <li className="hover:text-[#829B78] transition cursor-pointer">
+                <Link to="/">
+                  Home
+                </Link>
+              </li>
+              <li className="hover:text-[#829B78] transition cursor-pointer">
+                <Link to="/allproducts">
+                Products
+                </Link>
+                </li>
+              <li id='categories' 
+              className="hover:text-[#829B78] transition cursor-pointer">
+                <Link to="/#categories">
+                Categories
+                </Link></li>
+              <li id='contact'
+              className="hover:text-[#829B78] transition cursor-pointer">
+                <Link to="/#contact">
+                Contact Us
+                </Link></li>
             </ul>
           </div>
 

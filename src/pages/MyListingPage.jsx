@@ -1,7 +1,11 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 
 const MyListingPage = () => {
-  const [myProduct, setMyProduct] = useState("")
+  const [myProducts, setMyProducts] = useState([])
+  useEffect(()=>{
+    
+
+  })
   return (
     <div>MyListingPage</div>
   )
